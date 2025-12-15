@@ -18,7 +18,11 @@ https://github.com/nils-fjp/e-handel-webshop/wiki/TODO.md
 ## Länkar: 
 
 
-https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/clamp****
+### clamp:
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/clamp
+
+### snippets: 
 
 https://www.youtube.com/watch?v=TGh2NpCIDlc&t=245s
 
