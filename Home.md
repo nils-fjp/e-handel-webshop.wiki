@@ -2,6 +2,16 @@ Welcome to the e-handel-webshop wiki!
 
 
 
+Sidor:
+
+https://github.com/nils-fjp/e-handel-webshop/wiki/Komplett-dokumentation
+
+
+
+https://github.com/nils-fjp/e-handel-webshop/wiki/TODO.md
+
+
+
 
 
 Länkar: 
