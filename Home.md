@@ -2,7 +2,8 @@ Welcome to the e-handel-webshop wiki!
 
 
 
-Sidor:
+## Sidor:
+
 
 https://github.com/nils-fjp/e-handel-webshop/wiki/Komplett-dokumentation
 
@@ -14,7 +15,10 @@ https://github.com/nils-fjp/e-handel-webshop/wiki/TODO.md
 
 
 
-Länkar: 
+## Länkar: 
+
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/clamp****
 
 https://www.youtube.com/watch?v=TGh2NpCIDlc&t=245s
 
